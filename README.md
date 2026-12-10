@@ -31,15 +31,22 @@ SaaS, FMCG, agriculture, manufacturing, aerospace and logistics.
 
 ## The projects
 
-This is my own stuff, built in my own time because I can't help myself.
+I'm working on two things privately, in my own time, because I can't help myself.
 
-**[The living reconciliation](https://github.com/charissagibson/living-reconciliation)** - what if a balance sheet rec did itself?  This one pulls its own balance and evidence, signs itself off when it's low risk and nothing has changed, and reopens itself if someone posts a late journal.  (All made-up data.)
+### The living ledger
 
-**Something about cooking** - there's an app on the way, and that's all you're getting for now.  It's where I play, and try out new ways of building.
+This is the big one.  It's a much larger project than anything you can see here, and I'm building it behind closed doors.  The idea: books that keep themselves reconciled, and only tap you on the shoulder when something needs a person.
 
-**[Claude cheat sheets](https://claude.ai/artifact/LHiPg3y4g6kvwn7YLsSf6G)** - the guide I wrote so my friends and family can skip the months of trial and error I went through with Claude.
+I've put one small piece out in the open: [a balance sheet rec that does itself](https://github.com/charissagibson/living-reconciliation).  It pulls its own evidence, signs itself off when nothing risky has changed, and reopens if someone posts a late journal.  (All made-up data.)
 
-**[My Claude skills](https://github.com/charissagibson/claude-skills)** - the working methods I've taught Claude.  My favourite wraps up a session so nothing gets lost between today and tomorrow.
+### Something about cooking
+
+There's an app on the way, and that's all you're getting for now.  It's where I play, and try out new ways of building.
+
+### Things you can borrow
+
+- [Claude cheat sheets](https://claude.ai/artifact/LHiPg3y4g6kvwn7YLsSf6G) - the guide I wrote so my friends and family can skip the months of trial and error I went through.
+- [My Claude skills](https://github.com/charissagibson/claude-skills) - the working methods I've taught Claude.
 
 ## Come say hi
 
